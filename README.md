@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Delivery Route Optimization System
 
 ## 1. Project Overview
@@ -102,3 +103,6 @@ can be used to solve a delivery route optimization problem.
 The interactive dashboard presents route information,
 distance calculations, delivery time estimates and
 graph visualization.
+=======
+# DSA_Capstone_Smart_Delivery_Route_Optimization
+>>>>>>> d304a3d7813bb8ab1c021f9e5dc593a167ef199f
